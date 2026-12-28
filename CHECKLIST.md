@@ -6,4 +6,4 @@
 - [ ] 28.12. Consumers move in the same wave, no wrapper: `fs-kernel-types` `Quantity`/`Measure` (fs-module-recipe), the registry's `fs-core-value` does not take the value types.
 - [ ] 28.12. The wasm32 check; the line for this crate in the wasm crate list of the release tool.
 - [ ] 28.12. Release 0.1.0 after the rows; the org repo and the allowed-sources line are made by their owners.
-- [ ] 28.12. Host check (A4 row 12123 via C2): it must cover every Owner-sight record, not only masked ones, because an Open kind's Read ceiling is in force at once.
+- [ ] 28.12. Host check: it must cover every Owner-sight record, not only masked ones, because an Open kind's Read ceiling is in force at once.
