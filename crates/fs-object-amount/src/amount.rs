@@ -43,6 +43,10 @@ impl Amount {
         if text.is_empty() {
             return Err(AmountProblem::Empty);
         }
+        // the longest text is a sign, all digits and a point: a longer text is refused before any scan
+        if text.len() > AMOUNT_DIGITS_MAX + 2 {
+            return Err(AmountProblem::TooLong);
+        }
         let (negative, rest) = match text.strip_prefix('-') {
             Some(rest) => (true, rest),
             None => (false, text),
