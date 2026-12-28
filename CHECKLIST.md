@@ -7,3 +7,4 @@
 - [ ] 28.12. The wasm32 check; the line for this crate in the wasm crate list of the release tool.
 - [ ] 28.12. Release 0.1.0 after the rows; the org repo and the allowed-sources line are made by their owners.
 - [ ] 28.12. Host check: it must cover every Owner-sight record, not only masked ones, because an Open kind's Read ceiling is in force at once.
+- [ ] 28.12. Money is NOT this kind: `amount` is the bare number. A money kind (an amount plus a currency code) lives in its own object repo (name still to be decided by the user); the core-scope ruling line that says money IS `fs-object-amount` is fixed in the same wave.
