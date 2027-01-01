@@ -1,0 +1,21 @@
+[package]
+name = "fs-object-amount"
+description = "FreeSynergy: the amount (an exact decimal number of bounded size, never a float) as a value kind of the object contract"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish = ["freesynergy"]
+keywords = ["amount", "decimal", "exact"]
+categories = ["parser-implementations"]
+
+[dependencies]
+# The object contract: the kind implements `Kind`, the contract makes the object. The only FreeSynergy crate a value kind needs.
+fs-object = { version = "0.10.0", registry = "freesynergy" }
+serde = { version = "1", default-features = false, features = ["alloc"], optional = true }
+
+[features]
+default = []
+serde = ["dep:serde"]

@@ -1,0 +1,8 @@
+# Open work – fs-object-amount
+
+- [ ] 28.12. Card for the advisor: the declaration (marking `Open`, sight owner, AI ceiling `Read`) is a first guess for a plain vocabulary value; where a person's measure is private (a weight) the composite field decides the sight.
+- [ ] 28.12. Consumers move in the same wave, no wrapper: `fs-kernel-types` `Quantity`/`Measure` (fs-module-recipe), the registry's `fs-core-value` does not take the value types.
+- [ ] 28.12. The wasm32 check; the line for this crate in the wasm crate list of the release tool.
+- [ ] 28.12. Release 0.1.0 after the rows; the org repo and the allowed-sources line are made by their owners.
+- [ ] 28.12. Host check: it must cover every Owner-sight record, not only masked ones, because an Open kind's Read ceiling is in force at once.
+- [ ] 28.12. Money is NOT this kind: `amount` is the bare number. The money kind is `fs-object-money` (an amount plus a currency code from `fs-object-currency-code`), its own repo, cut later; the core-scope ruling line is fixed.
